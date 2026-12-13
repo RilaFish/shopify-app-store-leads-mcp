@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shopify-app-store": {
+      "url": "https://mcp.apify.com/?actors=rilafish/shopify-app-store-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

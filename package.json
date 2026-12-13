@@ -1,0 +1,51 @@
+{
+  "name": "shopify-app-store-leads-mcp",
+  "mcpName": "io.github.RilaFish/shopify-app-store-leads-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & Stdio MCP Server for Shopify App Store SaaS Intelligence, Developer Support Emails, Pricing Tiers & Competitor Churn Reviews powered by Apify.",
+  "type": "module",
+  "license": "MIT",
+  "author": "RilaFish",
+  "bin": {
+    "shopify-app-store-leads-mcp": "bin/cli.mjs",
+    "shopify-apps-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "server.json",
+    "glama.json",
+    "mcp-config.example.json"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs --mcp",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RilaFish/shopify-app-store-leads-mcp.git"
+  },
+  "homepage": "https://apify.com/rilafish/shopify-app-store-leads-mcp",
+  "bugs": {
+    "url": "https://github.com/RilaFish/shopify-app-store-leads-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "shopify",
+    "shopify-app-store",
+    "saas-intelligence",
+    "developer-emails",
+    "b2b-leads",
+    "competitor-reviews",
+    "churn-leads",
+    "ecommerce",
+    "apify"
+  ]
+}

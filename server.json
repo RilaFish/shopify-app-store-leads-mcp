@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RilaFish/shopify-app-store-leads-mcp",
+  "title": "Shopify App Store Scraper — Pricing, Emails & Reviews MCP",
+  "description": "Extract Shopify App Store apps, USD pricing plans, developer emails, and competitor churn reviews.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/rilafish/shopify-app-store-leads-mcp",
+  "repository": {
+    "url": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=rilafish/shopify-app-store-leads-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in the format: Bearer YOUR_APIFY_TOKEN",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
