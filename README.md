@@ -8,6 +8,8 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Extract **Shopify App Store SaaS intelligence & verified developer B2B contacts** (`supportEmail`, `developerWebsite`, `developerPartnerUrl`, normalized USD `pricingPlans`, `builtForShopify`, `worksWith`) OR switch to **`reviews` mode** to capture **1–3 star unhappy merchant leads** tagged automatically with `pricing_hike`, `support_delay`, `bug_broken`, `billing_dispute`, and `switching_away`.
 
+![Shopify App Store Leads, Pricing and Churn Reviews MCP Preview](https://rilafish.github.io/assets/previews/shopify-app-store-leads-mcp-preview.png)
+
 ## Quick Start
 
 ### 1. Hosted Apify MCP (Recommended — Zero Local Install)
