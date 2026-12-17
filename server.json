@@ -3,8 +3,17 @@
   "name": "io.github.RilaFish/shopify-app-store-leads-mcp",
   "title": "Shopify App Store Scraper — Pricing, Emails & Reviews MCP",
   "description": "Extract Shopify App Store apps, USD pricing plans, developer emails, and competitor churn reviews.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/rilafish/shopify-app-store-leads-mcp",
+  "icons": [
+    {
+      "src": "https://rilafish.dev/assets/icons/shopify-app-store-leads-mcp.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/RilaFish/shopify-app-store-leads-mcp",
     "source": "github"
