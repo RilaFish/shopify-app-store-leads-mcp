@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fshopify--app--store--leads--mcp-purple)](https://apify.com/rilafish/shopify-app-store-leads-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/shopify-app-store-leads-mcp/badge)](https://glama.ai/mcp/servers/RilaFish/shopify-app-store-leads-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rilafish-shopify-app-store-leads-mcp-99b0f8f8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rilafish-shopify-app-store-leads-mcp-99b0f8f8)
+
 
 Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wrapping the hosted Apify Actor [`rilafish/shopify-app-store-leads-mcp`](https://apify.com/rilafish/shopify-app-store-leads-mcp).
 
