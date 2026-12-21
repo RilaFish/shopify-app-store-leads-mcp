@@ -86,12 +86,12 @@ export const TOOL_DEFINITIONS = [
                 onlyNew: {
                     type: 'boolean',
                     default: false,
-                    description: 'Skip app handles already delivered in earlier runs using stateKey.',
+                    description: 'Skip app handles already delivered in earlier runs using stateStoreName.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'shopify-apps-seen-v1',
-                    description: 'Persistent Key-Value Store deduplication key when onlyNew=true.',
+                    description: 'Persistent Key-Value Store deduplication state identifier when onlyNew=true.',
                 },
             },
         },
@@ -133,10 +133,10 @@ export const TOOL_DEFINITIONS = [
                     default: false,
                     description: 'Skip review IDs already delivered in earlier runs.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'shopify-apps-seen-v1',
-                    description: 'Persistent Key-Value Store deduplication key when onlyNew=true.',
+                    description: 'Persistent Key-Value Store deduplication state identifier when onlyNew=true.',
                 },
             },
         },
@@ -166,7 +166,7 @@ OPTIONS:
   --sort <newest|relevance>   Review sort order (default: newest)
   --max-items <n>             Max records to deliver (default: 10)
   --only-new                  Skip records seen in earlier runs
-  --state-key <key>           Deduplication state key (default: shopify-apps-seen-v1)
+  --state-store-name <name>   Deduplication state identifier (default: shopify-apps-seen-v1)
   --markdown                  Print markdownBrief summaries instead of raw JSON
   --help, -h                  Show this help
 
@@ -258,8 +258,9 @@ export function parseCliArgs(argv) {
             case '--only-new':
                 opts.input.onlyNew = true;
                 break;
+            case '--state-store-name':
             case '--state-key':
-                opts.input.stateKey = next();
+                opts.input.stateStoreName = next();
                 break;
             default:
                 break;
@@ -359,7 +360,9 @@ export async function handleJsonRpcMessage(message, options = {}) {
                           reviewSortBy: args.reviewSortBy || 'newest',
                           maxItems: args.maxItems || 20,
                           onlyNew: Boolean(args.onlyNew),
-                          ...(args.stateKey ? { stateKey: args.stateKey } : {}),
+                          ...(args.stateStoreName || args.stateKey
+                              ? { stateStoreName: args.stateStoreName || args.stateKey }
+                              : {}),
                       }
                     : {
                           mode: 'apps',
